@@ -1,0 +1,37 @@
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    text-align:center;
+    background:#7cc96d;
+    margin:0;
+}
+
+h1{
+    color:#fff;
+    margin-top:20px;
+}
+
+p{
+    color:white;
+    font-size:18px;
+}
+
+canvas{
+    background:#d9f99d;
+    border:6px solid #5d8f2e;
+    margin-top:20px;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 30px;
+    font-size:18px;
+    background:green;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0d6d0d;
+}
